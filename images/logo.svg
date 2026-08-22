@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img"
+     aria-label="ManyAdvantures: a sun over two snow-capped mountains">
+  <rect width="512" height="512" fill="#43cbf8" />
+
+  <!-- Sun: a darker disc with a lighter one offset over it, clipped to the
+       circle, which leaves the crescent of shade on the lower right. -->
+  <clipPath id="sun">
+    <circle cx="140" cy="108" r="58" />
+  </clipPath>
+  <circle cx="140" cy="108" r="58" fill="#f2c63c" />
+  <circle cx="130" cy="96" r="58" fill="#fbd656" clip-path="url(#sun)" />
+
+  <!-- Back peak -->
+  <path d="M330 110 470 430H200Z" fill="#3b4143" />
+  <path d="M330 110 391 250 378 222 365 248 350 213 335 250 318 205 302 245 290 215 273 250Z"
+        fill="#e5eaf3" />
+
+  <!-- Front peak, overlapping the back one on its right slope -->
+  <path d="M205 175 345 430H70Z" fill="#5c6269" />
+  <path d="M205 175 268 290 256 262 245 288 231 250 216 288 200 255 186 286 172 260 158 288 144 290Z"
+        fill="#ecf0f8" />
+
+  <!-- Hills: a base band plus two mounds, the right one shaded where it laps
+       over the left. -->
+  <rect x="0" y="466" width="512" height="46" fill="#8cc63f" />
+  <path d="M-40 512Q170 358 380 512Z" fill="#8cc63f" />
+  <path d="M240 512Q420 372 560 512Z" fill="#7ab92e" />
+</svg>

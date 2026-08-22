@@ -1,5 +1,7 @@
 /* Resolves the colour theme before first paint so there is no flash, then wires
-   up the header toggle. Loaded synchronously from <head> for that reason. */
+   up the header toggle. Loaded synchronously from <head> for that reason.
+   Also stamps the current year into the footer copyright, since this is the one
+   script every page loads. */
 (function () {
   var STORAGE_KEY = "theme";
   var root = document.documentElement;
@@ -35,6 +37,11 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    var year = document.getElementById("year");
+    if (year) {
+      year.textContent = new Date().getFullYear();
+    }
+
     var button = document.querySelector(".theme-toggle");
     if (!button) {
       return;

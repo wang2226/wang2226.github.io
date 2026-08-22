@@ -25,10 +25,14 @@
         <a class="site-brand" href="./index.html">brucehrwang.com</a>
         <div class="site-header__actions">
           <nav class="site-nav" aria-label="Main">
+            <a class="nav-home" href="./index.html" aria-label="Home">cd ~</a>
             <a href="./blogs/blogs.html">Adventures</a>
             <a href="./photography/portfolio.html">Photography</a>
-            <a class="nav-home" href="./index.html" aria-label="Home">cd ~</a>
           </nav>
+          <button class="palette-open" type="button" aria-label="Search the site">
+            <span aria-hidden="true">Search</span>
+            <kbd aria-hidden="true">⌘K</kbd>
+          </button>
           <button
             class="theme-toggle"
             type="button"
@@ -49,36 +53,162 @@
     </header>
 
     <main>
-      <div class="wrap">
-        <section class="hero">
-          <p class="hero__tagline" aria-hidden="true">404</p>
-          <h1>No such file or directory</h1>
-          <p class="hero__intro">
-            That path is not a page. These are the ones that are:
+      <div class="wrap notfound">
+        <section class="notfound__hero">
+          <!-- Contour rings: one path in <defs>, re-scaled and rotated per ring,
+               so the backdrop reads like a topo map without a 40 KB SVG. -->
+          <svg
+            class="notfound__topo"
+            viewBox="0 0 1200 620"
+            preserveAspectRatio="xMidYMid meet"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <defs>
+              <path
+                id="nf-ring-a"
+                d="M0 -117C29 -118 69 -131 89 -120C109 -110 102 -74 120 -54C137 -34 194 -19 196 0C198 19 145 35 130 58C114 82 124 130 103 138C81 147 31 114 0 111C-31 107 -63 124 -86 116C-109 108 -119 81 -137 62C-154 42 -194 19 -190 0C-186 -19 -132 -33 -114 -51C-97 -70 -103 -103 -84 -113C-65 -124 -29 -116 0 -117Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.25"
+                vector-effect="non-scaling-stroke"
+              />
+              <path
+                id="nf-ring-b"
+                d="M123 -74C139 -59 126 -31 132 -7C138 18 171 54 158 71C145 88 87 88 54 96C21 104 -17 126 -41 119C-65 112 -69 74 -92 56C-115 37 -172 28 -178 9C-183 -10 -145 -34 -127 -57C-110 -81 -100 -124 -73 -131C-47 -137 1 -106 33 -96C66 -87 106 -89 123 -74Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.25"
+                vector-effect="non-scaling-stroke"
+              />
+            </defs>
+            <g>
+              <use href="#nf-ring-a" transform="translate(430 296) rotate(-3) scale(1.42)" />
+              <use href="#nf-ring-a" transform="translate(433 298) rotate(4) scale(1.19)" />
+              <use href="#nf-ring-a" transform="translate(436 300) rotate(-8) scale(0.98)" />
+              <use href="#nf-ring-a" transform="translate(439 302) rotate(5) scale(0.78)" />
+              <use href="#nf-ring-a" transform="translate(442 304) rotate(-2) scale(0.58)" />
+              <use href="#nf-ring-a" transform="translate(445 306) rotate(9) scale(0.39)" />
+              <use href="#nf-ring-a" transform="translate(448 308) rotate(-6) scale(0.21)" />
+            </g>
+            <g>
+              <use href="#nf-ring-b" transform="translate(884 326) rotate(10) scale(1.02)" />
+              <use href="#nf-ring-b" transform="translate(880 329) rotate(-7) scale(0.82)" />
+              <use href="#nf-ring-b" transform="translate(876 332) rotate(6) scale(0.62)" />
+              <use href="#nf-ring-b" transform="translate(872 335) rotate(-4) scale(0.42)" />
+              <use href="#nf-ring-b" transform="translate(868 338) rotate(13) scale(0.22)" />
+            </g>
+          </svg>
+
+          <p class="notfound__code" aria-hidden="true">404</p>
+          <h1 class="notfound__title">You wandered off the trail</h1>
+          <p class="notfound__intro">
+            This path does not go anywhere. Here is the way back to marked
+            ground.
           </p>
+
+          <div class="notfound__shell">
+            <div class="notfound__shell-bar" aria-hidden="true">
+              <span class="notfound__dot"></span>
+              <span class="notfound__dot"></span>
+              <span class="notfound__dot"></span>
+              <span class="notfound__shell-title">zsh — brucehrwang.com</span>
+            </div>
+            <div class="notfound__shell-body">
+              <p class="notfound__line">
+                <span class="notfound__prompt">~ %</span>
+                cd <span class="notfound__path">/this/page</span>
+              </p>
+              <p class="notfound__line notfound__error">
+                cd: no such file or directory:
+                <span class="notfound__path">/this/page</span>
+              </p>
+              <p class="notfound__line">
+                <span class="notfound__prompt">~ %</span>
+                <span class="notfound__cursor" aria-hidden="true"></span>
+              </p>
+            </div>
+          </div>
         </section>
 
-        <div class="card-grid">
-          <a class="card" href="./index.html">
+        <div class="card-grid notfound__grid">
+          <a class="card notfound__card" href="./index.html">
             <div class="card__body">
+              <span class="notfound__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 5h16v14H4z" />
+                  <path d="m7.5 10 2.5 2-2.5 2M12.5 14h4" />
+                </svg>
+              </span>
               <h2>cd ~</h2>
-              <p>The home terminal. Type <code>help</code> or <code>ls</code>.</p>
+              <p>
+                The home terminal. Type <code>help</code> or <code>ls</code> to
+                look around.
+              </p>
+              <span class="card__link">Open the shell</span>
             </div>
           </a>
-          <a class="card" href="./blogs/blogs.html">
+          <a class="card notfound__card" href="./blogs/blogs.html">
             <div class="card__body">
+              <span class="notfound__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="m3 18 5.5-9 3.2 5 2.1-3.4L21 18z" />
+                  <path d="M8.5 9 6.9 6.3M14.8 10.6 16.5 8" />
+                </svg>
+              </span>
               <h2>Adventures</h2>
               <p>Trip reports from hiking, skiing, and biking in the mountains.</p>
+              <span class="card__link">Read the trips</span>
             </div>
           </a>
-          <a class="card" href="./photography/portfolio.html">
+          <a class="card notfound__card" href="./photography/portfolio.html">
             <div class="card__body">
+              <span class="notfound__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 8.5h3.4L8 6h8l1.6 2.5H21V19H3z" />
+                  <circle cx="12" cy="13.2" r="3.4" />
+                </svg>
+              </span>
               <h2>Photography</h2>
               <p>Road trips, national parks, and long light.</p>
+              <span class="card__link">See the gallery</span>
             </div>
           </a>
         </div>
       </div>
     </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>&copy; <span id="year">2026</span> @brucehrwang</p>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a class="nav-home" href="./index.html" aria-label="Home">cd ~</a>
+          <a href="./blogs/blogs.html">Adventures</a>
+          <a href="./photography/portfolio.html">Photography</a>
+          <a
+            href="https://www.youtube.com/channel/UCt2tHvQZmlkzd6xI_DGpMCQ"
+            target="_blank"
+            rel="noopener"
+            >YouTube</a
+          >
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      /* Show the address that actually missed. textContent, never innerHTML —
+         the path is attacker-controlled. */
+      (function () {
+        var path = window.location.pathname + window.location.search;
+        if (path && path !== "/" && path.length < 120) {
+          var slots = document.querySelectorAll(".notfound__path");
+          for (var i = 0; i < slots.length; i++) {
+            slots[i].textContent = path;
+          }
+        }
+      })();
+    </script>
+    <script src="./assets/search-index.js"></script>
+    <script src="./assets/palette.js"></script>
   </body>
 </html>
