@@ -57,6 +57,13 @@ window.SITE_SEARCH_INDEX = [
   "keywords": "Mount Hood, Oregon · June 22, 2021 Summer skiing on Mount Hood had been on my bucket list ever since I found out that the mountain offers year-round skiing. Since the best snow comes early in the"
  },
  {
+  "title": "Maple Pass Loop",
+  "url": "blogs/maplepass.html",
+  "group": "Adventures",
+  "meta": "North Cascades, Washington · September 26, 2026",
+  "keywords": "North Cascades, Washington · September 26, 2026 The Maple Pass Loop is one of the most popular hikes along the North Cascades Highway. Starting at Rainy Pass, the 7.2-mile loop gains about 2,000 feet as it cl"
+ },
+ {
   "title": "Maroon Bells",
   "url": "blogs/maroon.html",
   "group": "Adventures",
@@ -67,8 +74,8 @@ window.SITE_SEARCH_INDEX = [
   "title": "Ski Montana",
   "url": "blogs/montana.html",
   "group": "Adventures",
-  "meta": "Bridger and Big Sky, Montana · 2021–22 season",
-  "keywords": "Bridger and Big Sky, Montana · 2021–22 season This is a tribute to my 2022 ski season while living in Bozeman, Montana. I logged 69 ski days, covered over 700 miles, and racked up 629,000 vertical feet. Dur"
+  "meta": "Bozeman, Montana · 2021–22 season",
+  "keywords": "Bozeman, Montana · 2021–22 season This is a tribute to my 2022 ski season while living in Bozeman, Montana. I logged 69 ski days, covered over 700 miles, and racked up 629,000 vertical feet. Dur"
  },
  {
   "title": "Hike to Camp Muir",
@@ -83,6 +90,13 @@ window.SITE_SEARCH_INDEX = [
   "group": "Adventures",
   "meta": "Mount Baker, Washington · August 2025",
   "keywords": "Mount Baker, Washington · August 2025 Park Butte is a 7.5-mile round-trip hike in Washington’s Mount Baker area, with about 2,200 feet of elevation gain. The trail leads through forest, meadows, and"
+ },
+ {
+  "title": "Mount Pilchuck Lookout",
+  "url": "blogs/pilchuck.html",
+  "group": "Adventures",
+  "meta": "Mount Pilchuck, Washington · September 20, 2026",
+  "keywords": "Mount Pilchuck, Washington · September 20, 2026 Mount Pilchuck is one of the most popular lookout hikes near Seattle. The trail is 5.4 miles round trip with about 2,300 feet of elevation gain, and it ends at "
  },
  {
   "title": "Cascade Pass to Sahale Camp",
@@ -116,8 +130,8 @@ window.SITE_SEARCH_INDEX = [
   "title": "Ski Utah",
   "url": "blogs/utah.html",
   "group": "Adventures",
-  "meta": "Utah · March 2022",
-  "keywords": "Utah · March 2022 I skied Snowbird, Alta, Deer Valley, Park City, and Powder Mountain, checking each one off my list from National Geographic's book \"100 Slopes of a Lifetime.\" I"
+  "meta": "Wasatch Range, Utah · March 2022",
+  "keywords": "Wasatch Range, Utah · March 2022 I skied Snowbird, Alta, Deer Valley, Park City, and Powder Mountain, checking each one off my list from National Geographic's book \"100 Slopes of a Lifetime.\" I"
  },
  {
   "title": "Summiting Wheeler Peak in Nevada",
@@ -125,6 +139,13 @@ window.SITE_SEARCH_INDEX = [
   "group": "Adventures",
   "meta": "Great Basin National Park, Nevada · July 3, 2021",
   "keywords": "Great Basin National Park, Nevada · July 3, 2021 Wheeler Peak came onto my radar last summer while I was traveling U.S. 50, a.k.a. the Loneliest Road in America. I did not reach the summit that year because I "
+ },
+ {
+  "title": "Yellow Aster Butte",
+  "url": "blogs/yellowasterbutte.html",
+  "group": "Adventures",
+  "meta": "Mount Baker, Washington · October 3, 2026",
+  "keywords": "Mount Baker, Washington · October 3, 2026 Yellow Aster Butte is one of the best fall-color hikes in the Mount Baker area. The trail is 7.5 miles round trip with about 2,550 feet of elevation gain, climb"
  },
  {
   "title": "Sichuan, China",

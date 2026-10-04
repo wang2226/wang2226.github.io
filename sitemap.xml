@@ -14,12 +14,12 @@
   </url>
   <url>
     <loc>https://brucehrwang.com/blogs/blogs.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-10-04</lastmod>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://brucehrwang.com/photography/portfolio.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-08-22</lastmod>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://brucehrwang.com/images/web/2.jpg</image:loc>
@@ -223,13 +223,43 @@
     </image:image>
   </url>
   <url>
+    <loc>https://brucehrwang.com/blogs/maplepass.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://brucehrwang.com/blogs/images/web/maplepass/lake-ann.jpeg</image:loc>
+      <image:title>Lake Ann far below a snow-dusted trail on the Maple Pass Loop</image:title>
+      <image:caption>Maple Pass Loop — North Cascades, Washington</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://brucehrwang.com/blogs/pilchuck.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://brucehrwang.com/blogs/images/web/pilchuck/rainier.jpeg</image:loc>
+      <image:title>Mount Rainier rising above a sea of fog, seen from Mount Pilchuck</image:title>
+      <image:caption>Mount Pilchuck Lookout Hike, Washington</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://brucehrwang.com/blogs/yellowasterbutte.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://brucehrwang.com/blogs/images/web/yellowasterbutte/shuksan-baker.jpeg</image:loc>
+      <image:title>Mount Shuksan and Mount Baker above a hillside of red huckleberry on the Yellow Aster Butte trail</image:title>
+      <image:caption>Yellow Aster Butte Hike — Mount Baker, Washington</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://brucehrwang.com/blogs/hiddenlake.html</loc>
     <lastmod>2026-08-15</lastmod>
     <priority>0.70</priority>
     <image:image>
-      <image:loc>https://brucehrwang.com/blogs/images/web/hidden/road1.JPG</image:loc>
+      <image:loc>https://brucehrwang.com/blogs/images/web/hiddenlake/road-1.jpeg</image:loc>
       <image:title>A narrow dirt access road cut with ruts and eroded gullies</image:title>
-      <image:caption>Hidden Lake Lookout Hike — North Cascades, WA</image:caption>
+      <image:caption>Hidden Lake Lookout Hike — North Cascades, Washington</image:caption>
     </image:image>
   </url>
   <url>
@@ -237,7 +267,7 @@
     <lastmod>2026-08-15</lastmod>
     <priority>0.70</priority>
     <image:image>
-      <image:loc>https://brucehrwang.com/blogs/images/web/parkbutte/1.jpeg</image:loc>
+      <image:loc>https://brucehrwang.com/blogs/images/web/parkbutte/meadow-trail.jpeg</image:loc>
       <image:title>A dirt trail crossing a meadow of scattered conifers below the snow-covered slopes of Mount Baker</image:title>
       <image:caption>Park Butte Lookout Hike — Mount Baker, Washington</image:caption>
     </image:image>
@@ -247,9 +277,9 @@
     <lastmod>2026-08-15</lastmod>
     <priority>0.70</priority>
     <image:image>
-      <image:loc>https://brucehrwang.com/blogs/images/web/sahale/start1.jpeg</image:loc>
+      <image:loc>https://brucehrwang.com/blogs/images/web/sahale/start-1.jpeg</image:loc>
       <image:title>Mountain scenery rising above the trailhead parking lot</image:title>
-      <image:caption>Cascade Pass to Sahale Camp — North Cascades</image:caption>
+      <image:caption>Cascade Pass to Sahale Camp — North Cascades, Washington</image:caption>
     </image:image>
   </url>
   <url>
@@ -267,9 +297,9 @@
     <lastmod>2026-08-15</lastmod>
     <priority>0.70</priority>
     <image:image>
-      <image:loc>https://brucehrwang.com/blogs/images/web/sunrise/road_1.jpeg</image:loc>
+      <image:loc>https://brucehrwang.com/blogs/images/web/sunrise/road-1.jpeg</image:loc>
       <image:title>An empty park road with no cars on it</image:title>
-      <image:caption>Biking Sunrise Road — Mount Rainier National Park</image:caption>
+      <image:caption>Biking Sunrise Road — Mount Rainier, Washington</image:caption>
     </image:image>
   </url>
   <url>
@@ -287,7 +317,7 @@
     <lastmod>2026-08-15</lastmod>
     <priority>0.70</priority>
     <image:image>
-      <image:loc>https://brucehrwang.com/blogs/images/web/ski22/stat.jpeg</image:loc>
+      <image:loc>https://brucehrwang.com/blogs/images/web/montana/stat.jpeg</image:loc>
       <image:title>A season summary showing total ski days, miles, and vertical feet</image:title>
       <image:caption>Ski Montana — Bridger Bowl and Big Sky</image:caption>
     </image:image>
@@ -307,7 +337,7 @@
     <lastmod>2026-08-15</lastmod>
     <priority>0.70</priority>
     <image:image>
-      <image:loc>https://brucehrwang.com/blogs/images/web/maroon_bells/pic1.jpeg</image:loc>
+      <image:loc>https://brucehrwang.com/blogs/images/web/maroon/maroon-bells.jpeg</image:loc>
       <image:title>The bell-shaped Maroon Bells rising above the valley</image:title>
       <image:caption>Maroon Bells Hike — Aspen, Colorado</image:caption>
     </image:image>
@@ -319,7 +349,7 @@
     <image:image>
       <image:loc>https://brucehrwang.com/blogs/images/web/glacier/strava.jpeg</image:loc>
       <image:title>A ride summary screen showing distance and elevation gain</image:title>
-      <image:caption>Bike Going-to-the-Sun Road, Glacier National Park</image:caption>
+      <image:caption>Bike Going-to-the-Sun Road — Glacier National Park, Montana</image:caption>
     </image:image>
   </url>
   <url>
@@ -349,7 +379,7 @@
     <image:image>
       <image:loc>https://brucehrwang.com/blogs/images/web/wheeler/first.jpeg</image:loc>
       <image:title>Wheeler Peak seen for the first time on arrival</image:title>
-      <image:caption>Summiting Wheeler Peak — Great Basin National Park</image:caption>
+      <image:caption>Summiting Wheeler Peak — Great Basin National Park, Nevada</image:caption>
     </image:image>
   </url>
   <url>
@@ -367,7 +397,7 @@
     <lastmod>2026-08-15</lastmod>
     <priority>0.70</priority>
     <image:image>
-      <image:loc>https://brucehrwang.com/blogs/images/web/SouthSister/spencer.jpeg</image:loc>
+      <image:loc>https://brucehrwang.com/blogs/images/web/southsister/spencer.jpeg</image:loc>
       <image:title>View from the top of Spencer Butte, the local training hike near Eugene</image:title>
       <image:caption>The False Summit of South Sister, Oregon</image:caption>
     </image:image>

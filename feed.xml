@@ -5,15 +5,39 @@
     <link>https://brucehrwang.com/blogs/blogs.html</link>
     <description>Trip reports from hiking, skiing, mountaineering, and biking across the Cascades, Rockies, and beyond.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 15 Aug 2026 04:48:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 04 Oct 2026 06:13:02 +0000</lastBuildDate>
     <atom:link href="https://brucehrwang.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Hidden Lake Lookout Hike — North Cascades, WA</title>
+      <title>Maple Pass Loop — North Cascades, Washington</title>
+      <link>https://brucehrwang.com/blogs/maplepass.html</link>
+      <guid isPermaLink="true">https://brucehrwang.com/blogs/maplepass.html</guid>
+      <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Hiking the 7.2-mile Maple Pass Loop from Rainy Pass past Lake Ann and Heather Pass, starting in falling snow and finishing under blue sky, golden larches, and red huckleberry slopes.</description>
+      <enclosure url="https://brucehrwang.com/blogs/images/web/maplepass/lake-ann.jpeg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Mount Pilchuck Lookout Hike, Washington</title>
+      <link>https://brucehrwang.com/blogs/pilchuck.html</link>
+      <guid isPermaLink="true">https://brucehrwang.com/blogs/pilchuck.html</guid>
+      <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
+      <description>A 5.4-mile round trip with 2,300 feet of gain over granite boulder fields to the restored fire lookout on Mount Pilchuck, with Mount Rainier floating above a sea of fog.</description>
+      <enclosure url="https://brucehrwang.com/blogs/images/web/pilchuck/rainier.jpeg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Yellow Aster Butte Hike — Mount Baker, Washington</title>
+      <link>https://brucehrwang.com/blogs/yellowasterbutte.html</link>
+      <guid isPermaLink="true">https://brucehrwang.com/blogs/yellowasterbutte.html</guid>
+      <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
+      <description>A 7.5-mile round trip with 2,550 feet of gain through red huckleberry meadows to the top of Yellow Aster Butte, with Mount Baker, Mount Shuksan, and a basin of alpine tarns below.</description>
+      <enclosure url="https://brucehrwang.com/blogs/images/web/yellowasterbutte/shuksan-baker.jpeg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Hidden Lake Lookout Hike — North Cascades, Washington</title>
       <link>https://brucehrwang.com/blogs/hiddenlake.html</link>
       <guid isPermaLink="true">https://brucehrwang.com/blogs/hiddenlake.html</guid>
       <pubDate>Sun, 21 Sep 2025 00:00:00 +0000</pubDate>
       <description>An 8-mile round trip in Washington’s North Cascades, climbing 3,300 feet through forest and wildflower meadows to the historic Hidden Lake fire lookout.</description>
-      <enclosure url="https://brucehrwang.com/blogs/images/web/hidden/road1.JPG" type="image/jpeg" />
+      <enclosure url="https://brucehrwang.com/blogs/images/web/hiddenlake/road-1.jpeg" type="image/jpeg" />
     </item>
     <item>
       <title>Park Butte Lookout Hike — Mount Baker, Washington</title>
@@ -21,15 +45,15 @@
       <guid isPermaLink="true">https://brucehrwang.com/blogs/parkbutte.html</guid>
       <pubDate>Sun, 21 Sep 2025 00:00:00 +0000</pubDate>
       <description>A 7.5-mile round-trip hike in Washington’s Mount Baker area, climbing about 2,200 feet through forest, meadows, and boulder fields to a historic fire lookout.</description>
-      <enclosure url="https://brucehrwang.com/blogs/images/web/parkbutte/1.jpeg" type="image/jpeg" />
+      <enclosure url="https://brucehrwang.com/blogs/images/web/parkbutte/meadow-trail.jpeg" type="image/jpeg" />
     </item>
     <item>
-      <title>Cascade Pass to Sahale Camp — North Cascades</title>
+      <title>Cascade Pass to Sahale Camp — North Cascades, Washington</title>
       <link>https://brucehrwang.com/blogs/sahale.html</link>
       <guid isPermaLink="true">https://brucehrwang.com/blogs/sahale.html</guid>
       <pubDate>Sun, 21 Sep 2025 00:00:00 +0000</pubDate>
       <description>A demanding 12-mile round trip from Cascade Pass to Sahale Glacier Camp in the North Cascades, climbing 4,000 feet past turquoise Doubtful Lake.</description>
-      <enclosure url="https://brucehrwang.com/blogs/images/web/sahale/start1.jpeg" type="image/jpeg" />
+      <enclosure url="https://brucehrwang.com/blogs/images/web/sahale/start-1.jpeg" type="image/jpeg" />
     </item>
     <item>
       <title>Hike to Camp Muir — Mount Rainier, Washington</title>
@@ -40,12 +64,12 @@
       <enclosure url="https://brucehrwang.com/blogs/images/web/muir/start.jpeg" type="image/jpeg" />
     </item>
     <item>
-      <title>Biking Sunrise Road — Mount Rainier National Park</title>
+      <title>Biking Sunrise Road — Mount Rainier, Washington</title>
       <link>https://brucehrwang.com/blogs/sunrise.html</link>
       <guid isPermaLink="true">https://brucehrwang.com/blogs/sunrise.html</guid>
       <pubDate>Sun, 29 Jun 2025 00:00:00 +0000</pubDate>
       <description>Riding Sunrise Road in Mount Rainier National Park car-free, a 28-mile round trip with 3,083 feet of climbing.</description>
-      <enclosure url="https://brucehrwang.com/blogs/images/web/sunrise/road_1.jpeg" type="image/jpeg" />
+      <enclosure url="https://brucehrwang.com/blogs/images/web/sunrise/road-1.jpeg" type="image/jpeg" />
     </item>
     <item>
       <title>Christmas 2022 Ski Trip — Salt Lake City, Utah</title>
@@ -61,7 +85,7 @@
       <guid isPermaLink="true">https://brucehrwang.com/blogs/montana.html</guid>
       <pubDate>Sat, 30 Nov 2024 00:00:00 +0000</pubDate>
       <description>A tribute to a 69-day ski season based in Bozeman, Montana, from the ridge at Bridger to a May ski tour at Beehive Basin.</description>
-      <enclosure url="https://brucehrwang.com/blogs/images/web/ski22/stat.jpeg" type="image/jpeg" />
+      <enclosure url="https://brucehrwang.com/blogs/images/web/montana/stat.jpeg" type="image/jpeg" />
     </item>
     <item>
       <title>Ski Colorado — Breckenridge, Vail and Keystone</title>
@@ -77,10 +101,10 @@
       <guid isPermaLink="true">https://brucehrwang.com/blogs/maroon.html</guid>
       <pubDate>Fri, 29 Nov 2024 00:00:00 +0000</pubDate>
       <description>Exploring the Maroon Bells above Maroon Creek Valley near Aspen, Colorado, along with the Crater Lake Trail and the John Denver Sanctuary.</description>
-      <enclosure url="https://brucehrwang.com/blogs/images/web/maroon_bells/pic1.jpeg" type="image/jpeg" />
+      <enclosure url="https://brucehrwang.com/blogs/images/web/maroon/maroon-bells.jpeg" type="image/jpeg" />
     </item>
     <item>
-      <title>Bike Going-to-the-Sun Road, Glacier National Park</title>
+      <title>Bike Going-to-the-Sun Road — Glacier National Park, Montana</title>
       <link>https://brucehrwang.com/blogs/glacier.html</link>
       <guid isPermaLink="true">https://brucehrwang.com/blogs/glacier.html</guid>
       <pubDate>Wed, 03 May 2023 00:00:00 +0000</pubDate>
@@ -104,7 +128,7 @@
       <enclosure url="https://brucehrwang.com/blogs/images/web/utah/book.jpeg" type="image/jpeg" />
     </item>
     <item>
-      <title>Summiting Wheeler Peak — Great Basin National Park</title>
+      <title>Summiting Wheeler Peak — Great Basin National Park, Nevada</title>
       <link>https://brucehrwang.com/blogs/wheeler.html</link>
       <guid isPermaLink="true">https://brucehrwang.com/blogs/wheeler.html</guid>
       <pubDate>Tue, 06 Jul 2021 00:00:00 +0000</pubDate>
@@ -125,7 +149,7 @@
       <guid isPermaLink="true">https://brucehrwang.com/blogs/southsister.html</guid>
       <pubDate>Sun, 20 Jun 2021 00:00:00 +0000</pubDate>
       <description>Scouting the snow-covered South Sister Summit Trail in June, climbing Lewis Glacier with an ice axe, and turning around at the false summit.</description>
-      <enclosure url="https://brucehrwang.com/blogs/images/web/SouthSister/spencer.jpeg" type="image/jpeg" />
+      <enclosure url="https://brucehrwang.com/blogs/images/web/southsister/spencer.jpeg" type="image/jpeg" />
     </item>
   </channel>
 </rss>

@@ -94,6 +94,27 @@
 
   var BLOGS = [
     {
+      slug: "yellowasterbutte",
+      title: "Yellow Aster Butte",
+      meta: "Mount Baker, Washington · October 3, 2026",
+      teaser:
+        "A 7.5-mile round trip climbing about 2,550 feet through red huckleberry meadows to the top of the butte, with Mount Baker, Mount Shuksan, and alpine tarns below.",
+    },
+    {
+      slug: "maplepass",
+      title: "Maple Pass Loop",
+      meta: "North Cascades, Washington · September 26, 2026",
+      teaser:
+        "A 7.2-mile loop from Rainy Pass past Lake Ann, Heather Pass, and Maple Pass, starting in falling snow and finishing among golden larches under blue sky.",
+    },
+    {
+      slug: "pilchuck",
+      title: "Mount Pilchuck Lookout",
+      meta: "Mount Pilchuck, Washington · September 20, 2026",
+      teaser:
+        "A 5.4-mile round trip gaining about 2,300 feet over granite boulder fields to a restored fire lookout, with Mount Rainier above a sea of fog.",
+    },
+    {
       slug: "sahale",
       title: "Cascade Pass to Sahale Camp",
       meta: "North Cascades, Washington · August 2025",
@@ -159,14 +180,14 @@
     {
       slug: "utah",
       title: "Ski Utah",
-      meta: "Utah · March 2022",
+      meta: "Wasatch Range, Utah · March 2022",
       teaser:
         "Skiing Snowbird, Alta, Deer Valley, Park City, and Powder Mountain, including a first snowcat ride off Lightning Ridge.",
     },
     {
       slug: "montana",
       title: "Ski Montana",
-      meta: "Bridger and Big Sky, Montana · 2021–22 season",
+      meta: "Bozeman, Montana · 2021–22 season",
       teaser:
         "A tribute to a 69-day ski season based in Bozeman, from the ridge at Bridger to a May ski tour at Beehive Basin.",
     },

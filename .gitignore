@@ -1,1 +1,7 @@
 .DS_Store
+
+# Full-size blog photos are only inputs to tools/build_blog_images.py. The pages
+# load the copies in blogs/images/web/, so those are the only ones committed.
+# (The portfolio's originals in images/ stay: its viewer opens them full size.)
+/blogs/images/*
+!/blogs/images/web/

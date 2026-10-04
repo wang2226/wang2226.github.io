@@ -6,8 +6,12 @@ The posts used to embed the originals straight off the camera, which meant
 the index never wider than ~400, so the copies below cover retina with room to
 spare while cutting the pages to a few MB.
 
-Originals stay in blogs/images/ and are never touched. Re-run after adding
-photos to a post:
+Put a post's photos in blogs/images/<slug>/, named after the post's page
+(blogs/<slug>.html), with lowercase hyphenated .jpeg names: summit-ridge.jpeg.
+
+Originals stay in blogs/images/ and are never touched. They are git-ignored
+(only images/web/ is committed), so they live on this machine alone. Re-run
+after adding photos to a post:
 
     python3 tools/build_blog_images.py
 """
