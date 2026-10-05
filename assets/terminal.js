@@ -329,7 +329,7 @@
         size: 128,
         cat: function () {
           print("Some commands never made it into help:", "dim");
-          print("  sudo   cowsay   fortune   matrix   sl   neofetch", "green");
+          print("  sudo   cowsay   fortune   matrix   sl   neofetch   slots", "green");
           print("  ...and a few more. Try the ones you would try on a real box.", "dim");
         },
       }),
@@ -996,6 +996,127 @@
 +----------------------------------+`);
     print("Achievement unlocked: found the cheat code.", "green");
   }
+
+  /* A pocket version of the Research Idea Slot Machine: same three reels, no
+     abstract. The full machine lives at SLOT_URL. */
+  var SLOT_URL = "https://research-idea-slot-machine.github.io/";
+
+  var SLOT_REELS = [
+    {
+      label: "problem",
+      items: [
+        "Privacy Leakage", "Hallucination", "Reward Hacking", "Spurious Correlations",
+        "Distribution Shift", "Sycophancy", "Demographic Bias", "Jailbreaks",
+        "Prompt Injection", "Catastrophic Forgetting", "Miscalibration", "Deception",
+        "Benchmark Contamination", "Mode Collapse", "Error Cascades",
+        "Unfaithful Explanations", "Over-Refusal", "Backdoor Attacks",
+        "Cultural Blind Spots", "Wasted Compute",
+      ],
+    },
+    {
+      label: "method",
+      items: [
+        "Representation Steering", "Sparse Autoencoders", "Circuit Discovery",
+        "Contrastive Learning", "Preference Optimization", "Retrieval Augmentation",
+        "Causal Inference", "Automated Red Teaming", "Knowledge Distillation",
+        "Model Editing", "Self-Play", "Synthetic Data", "Mixture of Experts",
+        "Conformal Prediction", "Federated Learning", "Chain-of-Thought Monitoring",
+        "Formal Verification", "Machine Unlearning", "Data Attribution", "Game Theory",
+      ],
+    },
+    {
+      label: "domain",
+      items: [
+        "Multi-Agent Systems", "Code Assistants", "Healthcare", "Robotics", "Education",
+        "Autonomous Driving", "Scientific Discovery", "Recommender Systems",
+        "Legal Reasoning", "Finance", "Climate Modeling", "Mental Health Support",
+        "Web Agents", "Voice Assistants", "Content Moderation", "Drug Discovery",
+        "Video Games", "Search Engines", "Low-Resource Languages", "Peer Review",
+      ],
+    },
+  ];
+
+  var SLOT_LINES = [
+    "Checking arXiv for scoops",
+    "Bribing reviewer 2",
+    "Adding one more baseline",
+    "Rerunning with a new seed",
+    "Waiting for the GPU queue",
+    "Inventing an acronym",
+  ];
+
+  function pick(list) {
+    return list[Math.floor(Math.random() * list.length)];
+  }
+
+  function slots() {
+    var picks = SLOT_REELS.map(function (reel) {
+      return pick(reel.items);
+    });
+
+    print("RESEARCH IDEA SLOT MACHINE", "bright");
+    print(pick(SLOT_LINES) + " ...", "dim");
+    var reels = SLOT_REELS.map(function (reel) {
+      var value = span("", "green");
+      print([span("  " + padRight(reel.label, 9), "dim"), value]);
+      return value;
+    });
+
+    function payout() {
+      reels.forEach(function (value, i) {
+        value.textContent = picks[i];
+      });
+      print("");
+      print(
+        "Use " +
+          picks[1].toLowerCase() +
+          " to tackle " +
+          picks[0].toLowerCase() +
+          " in " +
+          picks[2].toLowerCase() +
+          ".",
+        "bright"
+      );
+      print("The full machine writes the abstract, the experiments, and reviewer 2's verdict:", "dim");
+      print([span("  "), link(SLOT_URL, SLOT_URL, true)]);
+    }
+
+    if (reduceMotion) return payout();
+
+    /* Each reel runs through its strip from a random spot and stops a beat
+       after the one to its left, like the real thing. */
+    return new Promise(function (resolve) {
+      var start = performance.now();
+      var offsets = SLOT_REELS.map(function (reel) {
+        return Math.floor(Math.random() * reel.items.length);
+      });
+      var ticks = 0;
+      (function spin() {
+        var elapsed = performance.now() - start;
+        var spinning = false;
+        reels.forEach(function (value, i) {
+          if (elapsed < 700 + i * 450) {
+            spinning = true;
+            var items = SLOT_REELS[i].items;
+            value.textContent = items[(offsets[i] + ticks) % items.length];
+          } else {
+            value.textContent = picks[i];
+          }
+        });
+        ticks++;
+        if (spinning) return setTimeout(spin, 70);
+        payout();
+        resolve();
+      })();
+    });
+  }
+
+  ["slots", "slot"].forEach(function (name) {
+    define(name, {
+      hidden: true,
+      run: slots,
+    });
+  });
 
   /* --------------------------------------------------------- animations */
 
