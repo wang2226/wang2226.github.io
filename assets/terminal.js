@@ -94,6 +94,13 @@
 
   var BLOGS = [
     {
+      slug: "baker",
+      title: "Backcountry Skiing to Artist Point",
+      meta: "Mount Baker, Washington · November 28, 2026",
+      teaser:
+        "A backcountry ski tour from Heather Meadows to Artist Point along the winter-closed stretch of the Mount Baker Highway (SR-542), with views of Mount Shuksan and Mount Baker.",
+    },
+    {
       slug: "yellowasterbutte",
       title: "Yellow Aster Butte",
       meta: "Mount Baker, Washington · October 3, 2026",

@@ -5,8 +5,16 @@
     <link>https://brucehrwang.com/blogs/blogs.html</link>
     <description>Trip reports from hiking, skiing, mountaineering, and biking across the Cascades, Rockies, and beyond.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 04 Oct 2026 06:13:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:46:09 +0000</lastBuildDate>
     <atom:link href="https://brucehrwang.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Backcountry Skiing to Artist Point — Mount Baker, Washington</title>
+      <link>https://brucehrwang.com/blogs/baker.html</link>
+      <guid isPermaLink="true">https://brucehrwang.com/blogs/baker.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description>A backcountry ski tour from Heather Meadows to Artist Point along the winter-closed stretch of the Mount Baker Highway (SR-542), with views of Mount Shuksan and Mount Baker.</description>
+      <enclosure url="https://brucehrwang.com/blogs/images/web/baker/IMG_4296.jpeg" type="image/jpeg" />
+    </item>
     <item>
       <title>Maple Pass Loop — North Cascades, Washington</title>
       <link>https://brucehrwang.com/blogs/maplepass.html</link>

@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://brucehrwang.com/blogs/blogs.html</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.90</priority>
   </url>
   <url>
@@ -220,6 +220,16 @@
       <image:loc>https://brucehrwang.com/images/web/44.jpg</image:loc>
       <image:title>Lake Tahoe, NV</image:title>
       <image:caption>Photograph from Lake Tahoe, NV</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://brucehrwang.com/blogs/baker.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://brucehrwang.com/blogs/images/web/baker/IMG_4296.jpeg</image:loc>
+      <image:title>A skier standing in parallel tracks with the summit pyramid of Mount Shuksan behind</image:title>
+      <image:caption>Backcountry Skiing to Artist Point — Mount Baker, Washington</image:caption>
     </image:image>
   </url>
   <url>

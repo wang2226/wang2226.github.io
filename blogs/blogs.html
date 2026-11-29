@@ -65,6 +65,14 @@
             "blogPost": [
               {
                 "@type": "BlogPosting",
+                "@id": "https://brucehrwang.com/blogs/baker.html#post",
+                "url": "https://brucehrwang.com/blogs/baker.html",
+                "headline": "Backcountry Skiing to Artist Point — Mount Baker, Washington",
+                "datePublished": "2026-11-28",
+                "image": "https://brucehrwang.com/blogs/images/web/baker/IMG_4296.jpeg"
+              },
+              {
+                "@type": "BlogPosting",
                 "@id": "https://brucehrwang.com/blogs/yellowasterbutte.html#post",
                 "url": "https://brucehrwang.com/blogs/yellowasterbutte.html",
                 "headline": "Yellow Aster Butte Hike — Mount Baker, Washington",
@@ -309,13 +317,39 @@
         <div class="home-layout">
           <div class="card-grid">
             <article class="card">
+              <a class="card__media" href="./baker.html" tabindex="-1">
+                <img
+                  src="./images/web/baker/IMG_4296.jpeg"
+                  alt="A skier standing in parallel tracks with the summit pyramid of Mount Shuksan behind"
+                  width="1200"
+                  height="1600"
+                  fetchpriority="high"
+                />
+              </a>
+              <div class="card__body">
+                <span class="card__tag">Backcountry Ski</span>
+                <h2 class="card__title">
+                  <a href="./baker.html">Backcountry Skiing to Artist Point</a>
+                </h2>
+                <p class="card__meta">Mount Baker, Washington · November 28, 2026</p>
+                <p class="card__excerpt">
+                  I followed the snow-covered Mount Baker Highway from Heather
+                  Meadows to Artist Point. From the end of the road I could see
+                  both Mount Baker and Mount Shuksan above the clouds in the valley.
+                </p>
+                <a class="card__link" href="./baker.html">Read more</a>
+              </div>
+            </article>
+
+            <article class="card">
               <a class="card__media" href="./yellowasterbutte.html" tabindex="-1">
                 <img
                   src="./images/web/yellowasterbutte/shuksan-baker.jpeg"
                   alt="Mount Shuksan and Mount Baker above a hillside of red huckleberry"
               height="675"
               width="900"
-                  fetchpriority="high"
+                  loading="lazy"
+                  decoding="async"
                 />
               </a>
               <div class="card__body">

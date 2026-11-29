@@ -22,6 +22,13 @@ window.SITE_SEARCH_INDEX = [
   "keywords": "photography photos gallery portfolio camera"
  },
  {
+  "title": "Backcountry Skiing to Artist Point",
+  "url": "blogs/baker.html",
+  "group": "Adventures",
+  "meta": "Mount Baker, Washington · November 28, 2026",
+  "keywords": "Mount Baker, Washington · November 28, 2026 In summer the Mount Baker Highway (SR-542) goes all the way to Artist Point. In winter the upper stretch closes to cars. I started my backcountry ski tour at He"
+ },
+ {
   "title": "Christmas 2022 Ski Trip",
   "url": "blogs/christmas.html",
   "group": "Adventures",
